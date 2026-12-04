@@ -1,5 +1,6 @@
 import "./About.css";
-import portfoliopic from '../../public/images/Screenshot 2026-12-04 104231.png'
+import portfoliopic from "../assets/portfoliopic.png";
+import Resume from "../Resume/Resume4.pdf";
 
 function About() {
   return (
@@ -22,23 +23,33 @@ function About() {
           </h3>
 
           <p>
-            I am a passionate Full Stack Development learner interested in
-            building modern, responsive and interactive web applications.
-          </p>
-
-          <p>
-            I enjoy working with frontend technologies like React.js,
-            JavaScript, HTML and CSS. I am also exploring backend development
+             My development journey includes working with frontend
+            technologies like React.js, JavaScript, HTML and CSS.
+            I am also expanding my knowledge of backend development
             using Node.js, Express.js and MongoDB.
           </p>
 
           <p>
-            I believe in learning by building practical projects and
-            continuously improving my development skills.
+            Before focusing on software development, I gained 1.5 years
+            of professional experience as an Onsite Engineer and Data
+            Analyst at Pioneer Drilling Company Pvt. Ltd. This experience
+            helped me develop practical problem-solving, data-handling
+            and coordination skills.
           </p>
 
-          <a href="#projects" className="about-btn">
-            RESUME →
+          <p>
+            I believe in continuous learning, experimenting with new
+            technologies and strengthening my skills through hands-on
+            projects
+          </p>
+
+          <a
+            href={Resume}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="about-btn"
+          >
+          VIEW RESUME →
           </a>
         </div>
       </div>

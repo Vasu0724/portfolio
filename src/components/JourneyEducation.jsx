@@ -13,11 +13,76 @@ function JourneyEducation() {
         </p>
       </div>
 
+      {/* Professional Experience */}
+
+      <div className="journey-section experience-section" id="experience">
+
+        <h3 className="journey-category">
+          <span>01</span> PROFESSIONAL EXPERIENCE
+        </h3>
+
+        <div className="timeline">
+
+          <div className="timeline-item">
+
+            <div className="timeline-date">
+              1.5 YEARS
+            </div>
+
+            <div className="timeline-content">
+
+              <h4>Onsite Engineer & Data Analyst</h4>
+
+              <h5>PIONEER DRILLING COMPANY PVT. LTD.</h5>
+
+              <p>
+                Worked for 1.5 years as an Onsite Engineer and Data Analyst,
+                gaining hands-on experience in onsite operations, parts-related
+                data handling and inventory monitoring.
+              </p>
+
+              <ul>
+                <li>
+                  Visited and worked across multiple locations as part of
+                  onsite engineering responsibilities.
+                </li>
+
+                <li>
+                  Collected, maintained and worked with data related to
+                  different parts and equipment.
+                </li>
+
+                <li>
+                  Monitored stock availability and maintained records
+                  of parts and inventory.
+                </li>
+
+                <li>
+                  Supported onsite operations through parts data tracking
+                  and stock monitoring.
+                </li>
+              </ul>
+
+              <a
+                href="https://www.linkedin.com/in/vasu-bansal0724/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="experience-link"
+              >
+                VIEW LINKEDIN PROFILE ↗
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
       {/* Full Stack Journey */}
 
       <div className="journey-section">
         <h3 className="journey-category">
-          <span>01</span> TRAINING & EDUCATION
+          <span>02</span> TRAINING & EDUCATION
         </h3>
 
         <div className="timeline">
@@ -60,7 +125,7 @@ function JourneyEducation() {
 
       <div className="journey-section education-section">
         <h3 className="journey-category">
-          <span>02</span> EDUCATION
+          <span>03</span> EDUCATION
         </h3>
 
         <div className="timeline">
@@ -68,7 +133,7 @@ function JourneyEducation() {
             <div className="timeline-date">B.TECH</div>
 
             <div className="timeline-content">
-              <h4>Maharaja Agrasen Institute of Technology</h4>
+              <h4>Maharaja Agrasen Institute Of Technology</h4>
               <h5>MAIT</h5>
 
               <p>Bachelor of Technology</p>
