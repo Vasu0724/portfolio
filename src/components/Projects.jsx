@@ -57,6 +57,15 @@ function Projects() {
           </div>
 
           <a
+            href="https://github.com/Vasu0724/portfolio1.git"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="project-link"
+            >
+              VIEW GITHUB REPO ↗
+          </a>
+
+          <a
             href="https://ola-clone-project-iota.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"

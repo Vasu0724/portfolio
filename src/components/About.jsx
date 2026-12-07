@@ -47,6 +47,7 @@ function About() {
             href={Resume}
             target="_blank"
             rel="noopener noreferrer"
+            download={Resume}
             className="about-btn"
           >
           VIEW RESUME →

@@ -33,6 +33,7 @@ function Home() {
             target="_blank"
             rel="noopener noreferrer"
             className="nav-resume"
+            download={Resume}
             onClick={() => setMenuOpen(false)}
           >
             Resume ↗
